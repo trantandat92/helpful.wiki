@@ -1,5 +1,7 @@
 ### **1. Thêm repo cần thiết**
+
 **CentOS 7/6.5/5.10 EPEL repository**
+
 `yum install epel-release`
 **CentOS 7/6.5/5.10 Nginx repository**
 ## CentOS 7 ##
